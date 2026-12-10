@@ -15,8 +15,7 @@ and the food court in-charge confirms every order before pick-up.
 ![Vercel](https://img.shields.io/badge/Frontend-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
-**[🚀 Live Demo](YOUR_VERCEL_LINK)** · **[✨ Features](#-features)** · **[🧱 Architecture](#-architecture)** · **[⚡ Quick Start](#-quick-start)** · **[☁️ Deploy](#-deployment)**
-
+**[🚀 Live Demo](https://food-court-self.vercel.app)** · 
 </div>
 
 ---
